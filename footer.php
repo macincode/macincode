@@ -111,6 +111,7 @@ echo '<footer class="main-footer">
                             <li><a href="ai-tools.php">AI Tools</a></li>
                             <li><a href="tech-stack.php">Tech Stack</a></li>
                             <li><a href="free-tools.php">Free Tools</a></li>
+                            <li><a href="recognition.php">Recognition</a></li>
                             <li><a href="https://www.managesight.com/job-opening/3a995184379f4e3491136b7353b7aa06">Careers</a></li>
                         </ul>
                     </div>

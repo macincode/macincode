@@ -282,6 +282,8 @@
                                 <h5 class="h5 my-3">Inside Macincode</h5>
                                 <li class="mt-1"><a href="about-us.php" class="text-decoration-none"><i
                                             class="fas fa-check-circle me-2 text-primary"></i>Who we are</a></li>
+                                <li class="mt-1"><a href="recognition.php" class="text-decoration-none"><i
+                                            class="fas fa-check-circle me-2 text-primary"></i>Recognition &amp; Presence</a></li>
                                 <li class="mt-1"><a href="our_team.php" class="text-decoration-none"><i
                                             class="fas fa-check-circle me-2 text-primary"></i>Our Core Team</a></li>
                                 <li class="mt-1"><a href="career.php" class="text-decoration-none"><i

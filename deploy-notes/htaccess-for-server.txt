@@ -32,6 +32,8 @@ Options -Indexes
 RewriteEngine On
 RewriteRule ^contact\.php$ /contact [R=301,L,NC]
 RewriteRule ^contact/?$ talk-to-us.php [L,NC]
+RewriteRule ^recognition\.php$ /recognition [R=301,L,NC]
+RewriteRule ^recognition/?$ recognition.php [L,NC]
 </IfModule>
 
 # Unknown URLs return a real 404 (not the home page)
@@ -50,6 +52,6 @@ ErrorDocument 403 /404.php
 </FilesMatch>
 
 # Never serve private folders or archives
-RedirectMatch 404 ^/(ser-brochures|cert-ai|certificate|logo)(/|$)
+RedirectMatch 404 ^/(ser-brochures|cert-ai|certificate|logo|docs)(/|$)
 RedirectMatch 404 \.(zip|bak|sql|log)$
 ===== PASTE END =====

@@ -2,7 +2,7 @@
 // Shared SEO tags: canonical + og:url, plus JSON-LD. Included from each page's <head>.
 echo '<script>try{var t=localStorage.getItem("mc_theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>' . "\n";
 $__file = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
-$__map  = ['talk-to-us.php' => 'contact'];
+$__map  = ['talk-to-us.php' => 'contact', 'recognition.php' => 'recognition'];
 $__url  = 'https://macincode.com/' . ($__file === 'index.php' ? '' : ($__map[$__file] ?? $__file));
 echo '<link rel="canonical" href="' . htmlspecialchars($__url, ENT_QUOTES) . '">' . "\n";
 echo '<meta property="og:url" content="' . htmlspecialchars($__url, ENT_QUOTES) . '">' . "\n";
@@ -30,7 +30,17 @@ if ($__file === 'index.php') {
             ['@type' => 'Place', 'name' => 'Macincode Japan', 'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'JP']],
         ],
         'contactPoint' => [['@type' => 'ContactPoint', 'contactType' => 'sales', 'email' => 'sales@macincode.com', 'telephone' => '+91 87789 76650']],
-        'sameAs' => ['https://algofusion.org', 'https://clopsai.com', 'https://hypexstudio.com'],
+        'sameAs' => [
+            'https://algofusion.org',
+            'https://clopsai.com',
+            'https://hypexstudio.com',
+            'https://in.linkedin.com/company/macincode',
+            'https://www.behance.net/macincotechnol',
+            'https://clutch.co/profile/macincode-technologies-private',
+            'https://www.goodfirms.co/company/macincode-technologies-private-limited',
+            'https://www.vendry.io/agency/macincode-technologies-private-limited',
+            'https://www.startupblink.com/top-startups/salem-in',
+        ],
     ];
     $__ld[] = ['@context' => 'https://schema.org', '@type' => 'WebSite', 'name' => 'Macincode', 'url' => 'https://macincode.com/'];
 }
@@ -43,6 +53,17 @@ $__services = [
 if (isset($__services[$__file])) {
     $__ld[] = ['@context' => 'https://schema.org', '@type' => 'Service', 'name' => $__services[$__file][0], 'description' => $__services[$__file][1],
         'provider' => ['@type' => 'Organization', 'name' => 'Macincode Technologies', 'url' => 'https://macincode.com/'], 'areaServed' => 'Worldwide'];
+}
+if ($__file === 'recognition.php') {
+    $__ld[] = [
+        '@context' => 'https://schema.org',
+        '@type' => 'BreadcrumbList',
+        'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://macincode.com/'],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => 'Company', 'item' => 'https://macincode.com/about.php'],
+            ['@type' => 'ListItem', 'position' => 3, 'name' => 'Recognition & Industry Presence', 'item' => 'https://macincode.com/recognition'],
+        ],
+    ];
 }
 foreach ($__ld as $__d) {
     echo '<script type="application/ld+json">' . json_encode($__d, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>' . "\n";
