@@ -1,0 +1,277 @@
+@media (min-width: 769px) {
+    .web_d_none {
+        display: none;
+    }
+}
+
+
+/* ============================================= Profile  Mobile Responsive Start  =================== */
+
+
+@font-face {
+    font-family: 'Lufga';
+    src: url('../fonts/LufgaRegular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cinzel';
+    src: url('../fonts/Cinzel-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Coco';
+    src: url('../fonts/Coco-Gothic-Regular-trial.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Syne';
+    src: url('../fonts/Syne-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'De_Rotterdam_Demo';
+    src: url('../fonts/DeRotterdamDemo-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Konigsberg';
+    src: url('../fonts/Königsberg\ Demo.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-family: 'Lufga', sans-serif;
+}
+
+.font-Cinzel {
+    font-family: 'Cinzel';
+}
+
+.font-Coco {
+    font-family: 'Coco';
+}
+
+.f-Syne {
+    font-family: 'Syne';
+}
+
+.f-De_Rotterdam {
+    font-family: 'De_Rotterdam_Demo';
+}
+
+.f-Konigsberg {
+    font-family: 'Konigsberg';
+}
+
+@media (max-width: 768px) {
+
+    .p-30 {
+        padding: 30px;
+    }
+
+    .hero_bg {
+        background-image: url(../img/profile/mask_group.png);
+        height: 660px;
+        background-color: #0d0d0d;
+
+    }
+
+    .img-fit {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        /* Optional: Center the image horizontally */
+    }
+
+    .user_img {
+        position: relative;
+        top: 30px;
+    }
+
+    .user_border {
+        border-bottom: 6px solid #CCD2E3;
+        margin: 0;
+        z-index: 2;
+    }
+
+    .section2_bg {
+        background-color: #ffffff;
+    }
+
+    .user_name {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 43.14px;
+        color: #FFFFFF;
+        text-align: center;
+        letter-spacing: 1px;
+    }
+
+    .user_role {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 18.73px;
+        color: #FFFFFF;
+        text-align: center;
+
+    }
+
+    .pro_name {
+        font-size: 14px;
+        font-weight: 900;
+        line-height: 19px;
+    }
+
+    .pro_name1 {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 19px;
+    }
+
+    .pro_color {
+        color: #CF3964;
+    }
+
+    .para {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 17px;
+        font-family: 'Syne';
+        color: #0D0D0D;
+    }
+
+    .para2 {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 17px;
+        color: #808080;
+        font-family: 'Syne';
+    }
+
+    .border_b {
+        border-bottom: 1px solid #000000;
+        width: fit-content;
+    }
+
+    .btn1 {
+        background-color: #0D0D0D;
+        color: #FFFFFF;
+        border-radius: 2px;
+        font-weight: 800;
+        font-size: 10px;
+        line-height: 13px;
+        height: 33px;
+    }
+
+    .btn2 {
+        background-color: #D9D9D9;
+        color: #0D0D0D;
+        border-radius: 2px;
+        font-weight: 800;
+        font-size: 10px;
+        line-height: 13px;
+        height: 33px;
+    }
+
+    .sec_border {
+        border-bottom: 1px solid #000000;
+        margin: 0;
+    }
+
+    .center {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .tbcenter {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card2 {
+        background-color: #0D0D0D;
+        padding: 20px;
+        border-color: #808080;
+        border-radius: 29px;
+        /* height:220px; */
+        width: 339px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .point_card_head {
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 15px;
+        color: #FFFFFF;
+    }
+
+    .point_card_para {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 15px;
+        color: #CCD2E3;
+    }
+
+    .logo_card {
+        height: 96px;
+        width: 96px
+    }
+
+    .company_sec_bg {
+        background-color: #0d0d0d;
+        color: #FFFFFF
+    }
+
+    .sec_dark {
+        background-color: #0D0D0D;
+        height: 140px;
+        width: 100%;
+    }
+
+    .sec_light {
+        background-color: #808080;
+        height: 140px;
+        width: 100%;
+    }
+
+    .own_create {
+        position: absolute;
+        top: 52%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .section7 {
+        position: relative;
+        height: 268px;
+    }
+
+    .footer1 {
+        gap: 74px;
+        justify-content: space-around;
+    }
+}

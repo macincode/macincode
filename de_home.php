@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--required meta tags-->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+    <!--twitter og-->
+    <meta name="twitter:site" content="@Macincode">
+    <meta name="twitter:creator" content="@Macincode">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Unified Cloud Dev[Sec]Ops Dashboard | Manage All Services Easily">
+    <meta name="twitter:description"
+        content="Easily manage all your cloud-based Dev[Sec]Ops services with our unified dashboard, enhancing efficiency and collaboration.">
+    <meta name="twitter:image" content="#">
+
+    <!--facebook og-->
+    <meta property="og:url" content="#">
+    <meta name="twitter:title" content="Unified Cloud Dev[Sec]Ops Dashboard | Manage All Services Easily">
+    <meta property="og:description"
+        content="Easily manage all your cloud-based Dev[Sec]Ops services with our unified dashboard, enhancing efficiency and collaboration.">
+    <meta property="og:image" content="#">
+    <meta property="og:image:secure_url" content="#">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+
+    <!--meta-->
+    <meta name="description"
+        content="Easily manage all your cloud-based Dev[Sec]Ops services with our unified dashboard, enhancing efficiency and collaboration.">
+    <meta name="author" content="Macincode">
+
+    <!--favicon icon-->
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="16x16">
+
+    <!--title-->
+    <title>Home - Macincode: Your Destination for Cutting-Edge Technology Solutions</title>
+
+    <!--google fonts-->
+    <!--<link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;family=Open+Sans:wght@400;600&amp;display=swap"
+        rel="stylesheet">-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!--<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--build:css-->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/main2.css">
+    <!-- File Load Ends -->
+
+    <!--custom css start-->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/animation-css.css">
+    <!--custom css end-->
+
+</head>
+
+
+<body>
+
+    <!--preloader start-->
+    <div id="preloader">
+        <div class="preloader-wrap">
+            <img src="assets/img/favicon.png" alt="logo" class="img-fluid preloader-icon" />
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+    <!--preloader end-->
+    <!--main content wrapper start-->
+    <div class="main-wrapper">
+
+        <!--header section start-->
+        <header class="main-header w-100">
+            <?php include 'header.php' ?>
+        </header>
+        <!--header section end-->
+
+
+
+        <!--hero section start-->
+        <section class="hero-section ptb-120 position-relative overflow-hidden"
+            style="background: url('assets/img/shape/color-particles-2.svg')no-repeat center top">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-xl-8 col-lg-10 mb-5">
+                        <div class="hero-content-wrap">
+                            <h1 class="fw-bold display-5" data-aos="fade-up">Single Dashboard for All your Cloud Managed
+                                &amp; Dev[Sec]Ops Services </h1>
+                            <p class="lead" data-aos="fade-up" data-aos-delay="50">Increase uptime and stability with
+                                Macincode Tecnologies DevOps. We'll take care of your cloud environments, operations and
+                                at a reasonable cost resource sucking solutions.
+                            </p>
+                            <div class="action-btns text-center pt-4" data-aos="fade-up" data-aos-delay="100">
+                                <a href="request-demo.php" class="btn btn-primary me-lg-3 me-sm-3">Start Free Trial</a>
+                                <a href="https://calendly.com/macincode/30min" class="btn btn-outline-primary">Talk to
+                                    Sales</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-9">
+                        <div class="position-relative" data-aos="fade-up" data-aos-delay="200">
+                            <ul class="position-absolute animate-element parallax-element widget-img-wrap z-2">
+                                <li class="layer" data-depth="0.04">
+                                    <img src="assets/img/screen/widget-3.png" alt="widget-img"
+                                        class="img-fluid widget-img-1 position-absolute shadow-lg rounded-custom">
+                                </li>
+                                <li class="layer" data-depth="0.02">
+                                    <img src="assets/img/screen/widget-4.png" alt="widget-img"
+                                        class="img-fluid widget-img-3 position-absolute shadow-lg rounded-custom">
+                                </li>
+                            </ul>
+                            <img src="assets/img/services/dashboard-img.png" alt="dashboard image"
+                                class="img-fluid position-relative rounded-custom mt-lg-5">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-dark position-absolute bottom-0 h-25 bottom-0 left-0 right-0 z--1 py-5"></div>
+        </section>
+        <!--hero section end-->
+
+        <!--feature section start-->
+        <section class="image-feature ptb-120">
+            <div class="container">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 col-12">
+                        <div class="feature-img-content">
+                            <div class="section-heading" data-aos="fade-up">
+                                <h2>What is DaaS?</h2>
+                                <p>
+                                    DaaS is a managed, cloud-based service that provides a unified DevOps toolchain. All
+                                    or most of the tools necessary for a continuous integration/continuous delivery
+                                    (CI/CD) pipeline are collected in a single platform. This platform is then provided
+                                    to
+                                    teams with the support of dedicated DevOps professionals
+                                </p>
+                            </div>
+                            <ul class="list-unstyled d-flex flex-wrap list-two-col mb-0 h_dm" data-aos="fade-up"
+                                data-aos-delay="50">
+                                <li>
+                                    <div class="icon-box">
+                                        <i class="fas fa-users text-white bg-primary rounded"></i>
+                                    </div>
+                                    <h3 class="h5">Software Analysis</h3>
+                                    <p>Objectively provide the best DevOps needs by analyzing your source.</p>
+                                </li>
+                                <li>
+                                    <div class="icon-box">
+                                        <i class="fas fa-fingerprint text-white bg-danger rounded"></i>
+                                    </div>
+                                    <h3 class="h5">Real Time Metrics</h3>
+                                    <p>
+                                        Interactively integrate extensible users maximizing resource utilization.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12">
+                        <div class="feature-img-holder p-lg-5 pt-3">
+                            <div
+                                class="p-lg-5 p-3 bg-danger-soft position-relative rounded-custom d-block feature-img-wrap">
+                                <div class="position-relative">
+                                    <img src="assets/img/screen/widget-5.png"
+                                        class="img-fluid rounded-custom position-relative" alt="feature-image"
+                                        data-aos="fade-up" data-aos-delay="50" />
+                                    <img src="assets/img/screen/widget-3.png"
+                                        class="img-fluid rounded-custom shadow position-absolute bottom--100 right--100 hide-medium"
+                                        alt="feature-image" data-aos="fade-up" data-aos-delay="100" />
+                                </div>
+                                <div class="position-absolute bg-dark-soft z--1 dot-mask dm-size-12 dm-wh-250 top-left">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="image-feature pt-60 pb-120">
+            <div class="container">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 col-12 order-lg-1">
+                        <div class="feature-img-content">
+                            <div class="section-heading" data-aos="fade-up">
+                                <h2>Measure your Application's efficiency for business</h2>
+                                <p>
+                                    The goal of DaaS is to enable organizations to focus on developing and delivering
+                                    software without having to worry about managing or maintaining tools. It is designed
+                                    to abstract away the intricacies of tool integration, deployment and maintenance.
+                                    This
+                                    enables teams to focus on higher-level tasks, and outsources significant manual
+                                    effort.
+                                </p>
+                            </div>
+                            <ul class="list-unstyled d-flex flex-wrap list-two-col mb-0 h_dm" data-aos="fade-up"
+                                data-aos-delay="50">
+                                <li>
+                                    <div class="icon-box">
+                                        <i class="fas fa-dollar-sign text-white bg-success rounded"></i>
+                                    </div>
+                                    <h3 class="h5">Mentorship and guidance</h3>
+                                    <p>
+                                        Understand your software needs to suggests the most affordable tools.
+                                    </p>
+                                </li>
+                                <li>
+                                    <div class="icon-box">
+                                        <i class="fas fa-headset text-white bg-dark rounded"></i>
+                                    </div>
+                                    <h3 class="h5">24*7 Macincode Engineers Support</h3>
+                                    <p>
+                                        Managed services provide access to dedicated DevOps engineers for support,
+                                        expertise and optimization
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12 order-lg-0">
+                        <div class="feature-img-holder p-lg-5 pt-3">
+                            <div
+                                class="bg-primary-soft p-lg-5 p-3 rounded-custom position-relative d-block feature-img-wrap">
+                                <div class="position-relative">
+                                    <img src="assets/img/screen/widget-8.png"
+                                        class="img-fluid rounded-custom position-relative" alt="feature-image"
+                                        data-aos="fade-up" data-aos-delay="50" />
+                                    <img src="assets/img/screen/widget-6.png"
+                                        class="img-fluid rounded-custom shadow position-absolute top--100 left--100 hide-medium"
+                                        alt="feature-image" data-aos="fade-up" data-aos-delay="100" />
+                                </div>
+                                <div
+                                    class="position-absolute bg-dark-soft z--1 dot-mask dm-size-12 dm-wh-250 bottom-right">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="image-feature pt-60 pb-120">
+            <div class="container">
+                <div class="row justify-content-between align-items-center">
+                    <div class="col-lg-5 col-12">
+                        <div class="feature-img-content">
+                            <div class="section-heading" data-aos="fade-up">
+                                <h2>Macincode Tecnologies DevOps</h2>
+                                <p>
+                                    DaaS cloud can provide small to medium businesses with enterprise-level
+                                    infrastructure and tooling without needing to hire more staff or build extensive
+                                    expertise. Instead, these businesses can rely on the experience of DaaS providers to
+                                    create, deploy
+                                    and optimize a pipeline for them. These pipelines are created to be intuitive and to
+                                    facilitate the smooth collaboration of all team members
+                                </p>
+                            </div>
+                            <ul class="list-unstyled d-flex flex-wrap list-two-col mt-5 h_dm" data-aos="fade-up"
+                                data-aos-delay="100">
+                                <li>
+                                    <div class="icon-box">
+                                        <i class="fas fa-briefcase text-white bg-warning rounded"></i>
+                                    </div>
+                                    <h3 class="h5">Fast Services</h3>
+                                    <p>Increase uptime and stability with Macincode Tecnologies DevOps. We'll take care
+                                        of your cloud environments, operations and at a reasonable cost</p>
+                                </li>
+                                <li>
+                                    <div class="icon-box">
+                                        <i class="fas fa-truck text-white bg-info rounded"></i>
+                                    </div>
+                                    <h3 class="h5">Full Suite of Cloud Managed Services</h3>
+                                    <p>Interactively integrate top tier DevOps tools with our advanced managed services
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12">
+                        <div class="feature-img-holder p-lg-5 pb-3">
+                            <div
+                                class="bg-danger-soft p-lg-5 p-3 rounded-custom position-relative d-block feature-img-wrap">
+                                <div class="position-relative">
+                                    <img src="assets/img/screen/widget-9.png"
+                                        class="img-fluid rounded-custom position-relative" alt="feature-image"
+                                        data-aos="fade-up" data-aos-delay="50" />
+                                    <img src="assets/img/screen/widget-10.png"
+                                        class="img-fluid rounded-custom shadow position-absolute top--100 right--100 hide-medium"
+                                        alt="feature-image" data-aos="fade-up" data-aos-delay="100" />
+                                </div>
+                                <div
+                                    class="position-absolute bg-dark-soft z--1 dot-mask dm-size-12 dm-wh-250 bottom-left">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature section end-->
+
+        <!--feature service grid section start-->
+        <section class="feature-section ptb-60 bg-dark text-white ">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 col-md-10">
+                        <div class="section-heading text-center" data-aos="fade-up">
+                            <h2>Things to Offer for an Organization.</h2>
+                            <p>Understand your operational goals and assess existing work processes and team dynamics to
+                                gauge DevOps capabilities</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="feature-grid">
+                            <div class="feature-card  bg-custom-light promo-border-hover border border-2 border-light text-white shadow-sm highlight-card rounded-custom p-5"
+                                data-aos="fade-up" data-aos-delay="50">
+                                <div class="icon-box d-inline-block rounded-circle bg-primary-soft mb-32">
+                                    <i class="fal fa-analytics icon-sm text-primary"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3 class="h5">Advanced analytics</h3>
+                                    <p>Data visualization is an easy way of radiating information and keep your KPIs
+                                        visible, facilitating continuous monitoring, and focusing on the objectives set
+                                        for you or your team.
+                                    </p>
+                                    <p> Professionally architect unique process improvements via optimal.</p>
+                                    <h6 class="mt-4">Included with...</h6>
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="py-1"><i class="fad fa-check-circle me-2 text-primary"></i>Heatmaps,
+                                            Treemaps</li>
+                                        <li class="py-1"><i class="fad fa-check-circle me-2 text-primary"></i>Histogram
+                                        </li>
+                                        <li class="py-1"><i class="fad fa-check-circle me-2 text-primary"></i>Pie
+                                            charts, Stacked bar charts</li>
+                                        <li class="py-1"><i
+                                                class="fad fa-check-circle me-2 text-primary"></i>Analytics-as-a-Service
+                                        </li>
+                                        <li class="py-1"><i class="fad fa-check-circle me-2 text-primary"></i>Showcasing
+                                            Success/Failure Rates</li>
+                                        <li class="py-1"><i class="fad fa-check-circle me-2 text-primary"></i>DevOps
+                                            Analytics</li>
+                                    </ul>
+                                </div>
+                                <!-- <a href="#" class="link-with-icon text-decoration-none mt-3">View Details <i
+                                        class="far fa-arrow-right"></i></a> -->
+                            </div>
+                            <div class="feature-card  bg-custom-light promo-border-hover border border-2 border-light text-white shadow-sm rounded-custom p-5"
+                                data-aos="fade-up" data-aos-delay="50">
+                                <div class="icon-box d-inline-block rounded-circle bg-success-soft mb-32">
+                                    <i class="fal fa-file-chart-line icon-sm text-success"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3 class="h5">Feeding Events Into a Data Lake</h3>
+                                    <p class="mb-0">Small-T: Preserve the data as much as possible with maximum detail.
+                                        Transformation is limited to the reduction of time-based granularity, ID
+                                        normalization across systems, and data-type conversions.
+                                    </p>
+                                    <p>Big-T: Join data from different sources and compute KPI values relevant to the
+                                        business
+                                    </p>
+                                </div>
+                                <!-- <a href="#" class="link-with-icon text-decoration-none mt-3">View Details <i
+                                        class="far fa-arrow-right"></i></a> -->
+                            </div>
+                            <div class="feature-card  bg-custom-light promo-border-hover border border-2 border-light text-white shadow-sm rounded-custom p-5"
+                                data-aos="fade-up" data-aos-delay="50">
+                                <div class="icon-box d-inline-block rounded-circle bg-danger-soft mb-32">
+                                    <i class="fal fa-user-friends icon-sm text-danger"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3 class="h5">KPI Extractions</h3>
+                                    <p class="mb-0">QThe goal of this phase is to distill information from the Data Lake
+                                        and aggregate data across three dimensions: Projects, Systems, and People.</p>
+                                    <!-- <h3 class="h5">CI Build Metadata and Logs</h3> -->
+                                    <!-- <p class="mb-0">QThe goal of this phase is to distill information from the Data Lake and aggregate data across three dimensions: Projects, Systems, and People.</p> -->
+                                </div>
+                                <!-- <a href="#" class="link-with-icon text-decoration-none mt-3">View Details <i
+                                        class="far fa-arrow-right"></i></a> -->
+                            </div>
+                            <div class="feature-card  bg-custom-light promo-border-hover border border-2 border-light text-white shadow-sm rounded-custom p-5"
+                                data-aos="fade-up" data-aos-delay="50">
+                                <div class="icon-box d-inline-block rounded-circle bg-dark-soft mb-32">
+                                    <i class="fal fa-spell-check icon-sm text-dark"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3 class="h5">Compare A/B Testing</h3>
+                                    <p class="mb-0">Design a suitable DevOps strategy; conduct pilot tests to evaluate
+                                        its effectiveness.</p>
+                                </div>
+                                <!-- <a href="#" class="link-with-icon text-decoration-none mt-3">View Details <i
+                                        class="far fa-arrow-right"></i></a> -->
+                            </div>
+                            <div class="feature-card  bg-custom-light promo-border-hover border border-2 border-light text-white shadow-sm rounded-custom p-5"
+                                data-aos="fade-up" data-aos-delay="50">
+                                <div class="icon-box d-inline-block rounded-circle bg-warning-soft mb-32">
+                                    <i class="fal fa-cog icon-sm text-warning"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3 class="h5">Easy Customization</h3>
+                                    <p class="mb-0">Trial and error approach with an internal DevOps team, leads to loss
+                                        of time and money.
+                                    </p>
+                                </div>
+                                <!-- <a href="#" class="link-with-icon text-decoration-none mt-3">View Details <i
+                                        class="far fa-arrow-right"></i></a> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature service grid section end-->
+
+
+        <!--our work process start-->
+        <section class="work-process bg-dark text-white">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center" data-aos="fade-up">
+                            <h2>Services that we offer</h2>
+                            <p>Together, DevOps and cloud computing are a powerhouse. While each offers greater
+                                effectiveness and business impact, together they are able to drive meaningful IT
+                                transformation that directly impacts business goals, regardless
+                                of the DevOps definition</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row d-flex align-items-center">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="50">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-folder-tree fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Cloud Consulting Services</h3>
+                            <p class="mb-0">We analyze your current system and requirements or your system needs to help
+                                you find the most cost-effective and efficient cloud-based solutions</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="100">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-bezier-curve fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Infrastructure As Code</h3>
+                            <p class="mb-0">Treats dynamic infrastructure as a software system, which means development
+                                tools and agile practices like TDD, CI, and CD can be used</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="150">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-layer-group fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Cost optimization</h3>
+                            <p class="mb-0">Cost Optimization is a professional advisory service that can identify and
+                                reduce your cloud gaps by right-costing and right-sizing on server usage for your
+                                software needs</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="200">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-truck fa-2x"></i>
+                            </div>
+                            <h3 class="h5">DevOps Setup</h3>
+                            <p class="mb-0">We addresses SDLC challenges through improved collaboration, workflow, and
+                                automation solutions while improving the quality and reducing costs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--our work process end-->
+
+
+        <!--work process section start-->
+        <section class="work-process ptb-60">
+            <div class="container">
+                <!-- <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center" data-aos="fade-up">
+                            <h4 class="h5 text-primary">Process</h4>
+                            <h2>We Follow Our Work Process</h2>
+                            <p>Conveniently mesh cooperative services via magnetic outsourcing. Dynamically grow functionalized value whereas accurate e-commerce. </p>
+                        </div>
+                    </div>
+                </div> -->
+                <div class="row d-flex align-items-center">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-3 mb-lg-0"
+                            data-aos="fade-up" data-aos-delay="50">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">1</span>
+                            </div>
+                            <h3 class="h5">DevSecOps Plan</h3>
+                            <p class="mb-0">Incorporates security as a significant component of DevOps practices.
+                                Through continuous monitoring, assessment and analysis.</p>
+                        </div>
+                    </div>
+                    <div class="dots-line first"></div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-3 mb-lg-0"
+                            data-aos="fade-up" data-aos-delay="100">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">2</span>
+                            </div>
+                            <h3 class="h5">AI & Machine Learning Ops</h3>
+                            <p class="mb-0">AI & ML Ops team improve collaboration between data science and development
+                                leading to an automated smart decision making on.</p>
+                        </div>
+                    </div>
+                    <div class="dots-line first"></div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-3 mb-lg-0 mb-md-0"
+                            data-aos="fade-up" data-aos-delay="150">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">3</span>
+                            </div>
+                            <h3 class="h5">Cloud Architecture audit</h3>
+                            <p class="mb-0">Service performs an in-depth analysis of the Application architecture,
+                                Network design, Initial system sizing and storage design, Security design, Scaling,
+                                Monitoring & Alerting process</p>
+                        </div>
+                    </div>
+                    <div class="dots-line first"></div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-0"
+                            data-aos="fade-up" data-aos-delay="200">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">4</span>
+                            </div>
+                            <h3 class="h5">Disaster Management</h3>
+                            <p class="mb-0">Disaster Recovery services enable business continuity without any hindrance
+                                to the operations in the event of a disaster.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--work process section end-->
+
+
+        <!-- Newsletter Start -->
+        <section class="digi-news-letter">
+            <div class="container">
+                <div class="bg-dark text-light rounded-custom p-4 p-md-5 p-lg-5">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6 col-md-12">
+                            <div class="digi-newsletter">
+                                <div>
+                                    <span class="span-arrow text-pink">Performance Analysis Test</span>
+                                    <img src="assets/img/devseco/arro_right.svg" alt="arrow" />
+                                </div>
+                                <h2>Test your Software Insights for Free with DaaS - Dev [Sec] Ops as a Service</h2>
+                                <p>
+                                    Provides the best optimization reports to improve and enhance your application's
+                                    performance.
+                                </p>
+                                <!-- <form class="mt-4">
+                                    <div class="position-relative digi-news-form">
+                                        <input type="text" required class="form-control" placeholder="Web Url" />
+                                        <button class="digi-news-button">Analyze Your Application</button>
+                                    </div>
+                                </form> -->
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="dg-news-img text-end">
+                                <img src="assets/img/mac_clou/d-pie.png" class="img-fluid text-end" alt="pie" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter End -->
+
+        <!--feature tab section start-->
+        <section class="feature-tab-section ptb-60 bg-light">
+            <div class="container">
+                <div class="row justify-content-center align-content-center">
+                    <div class="col-md-10 col-lg-7">
+                        <div class="section-heading text-center">
+                            <h4 class="h5 text-primary">Features</h4>
+                            <h2>Powerful Advanced Features</h2>
+                            <p>Dynamically initiate market positioning total linkage with clicks-and-mortar technology
+                                progressively procrastinate compelling.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <ul class="nav justify-content-center feature-tab-list-2 mb-0" id="nav-tab" role="tablist">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#tab-1" data-bs-toggle="tab" data-bs-target="#tab-1"
+                                    role="tab" aria-selected="false">
+                                    Integration of Tools
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#tab-2" data-bs-toggle="tab" data-bs-target="#tab-2"
+                                    role="tab" aria-selected="false">
+                                    Automation Monitoring
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#tab-3" data-bs-toggle="tab" data-bs-target="#tab-3"
+                                    role="tab" aria-selected="false">
+                                    Cloud Resources
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#tab-4" data-bs-toggle="tab" data-bs-target="#tab-4"
+                                    role="tab" aria-selected="false">
+                                    AWS vs Private Cloud
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="nav-tabContent">
+                            <div class="tab-pane fade pt-60 active show" id="tab-1" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>The integration tools are listed below that any companies with Devops or
+                                                Cloud provider can use…</h3>
+                                            <p>Continually network effective bandwidth whereas goal-oriented schemas.
+                                                Intrinsicly incentivize corporate synergy with accurate task
+                                                bricks-and-clicks leadership skills . </p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <!-- <img src="assets/img/screen/widget-12.png" alt="feature tab" class="img-fluid mt-4 mt-lg-0 mt-xl-0"> -->
+                                        <div
+                                            class="feature-img-wrap position-relative d-flex flex-column">
+                                            <ul class="img-overlay-list list-unstyled">
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="50">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Software compilation - Git</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="100">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Building - CI tools (like Jenkins)</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Testing - CT (like QuerySurge, Selenium, Cucumber,<br>
+                                                        JMeter)</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Packaging - artifact repository, application<br>
+                                                        pre-deployment staging</h6>
+                                                </li>
+                                            </ul>
+                                            <!-- <img src="assets/img/screen/widget-12.png" alt="feature image" class="img-fluid mt-4 mt-lg-0 mt-xl-0" data-aos="fade-up"> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade pt-60" id="tab-2" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <!-- <img src="assets/img/screen/widget-8.png" alt="feature tab" class="img-fluid mb-4 mb-lg-0 mb-xl-0"> -->
+                                        <ul class="img-overlay-list list-unstyled">
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Releasing - change, release approvals, release
+                                                    automation
+                                                </h6>
+                                            </li>
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Configuring - infrastructure config, infrastructure as<br>
+                                                    code tools</h6>
+                                            </li>
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Monitoring - applications performance monitoring,<br>
+                                                    end-user experience(Prometheus , Grafana)</h6>
+                                            </li>
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Deployment - Vagrant
+                                                </h6>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>Automation Power</h3>
+                                            <p> Lesser problem moving code from one environment to other if by adopting
+                                                all this automation and tooling you are still making one team a
+                                                bottleneck to move from one step of checking in your code into source
+                                                code
+                                                repository to triggering a build on that and that really doesn't help
+                                                you with the automation</p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade pt-60" id="tab-3" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>Cloud Resources</h3>
+                                            <p>Containerization is another technology that can work as it abstracts a
+                                                number of environment variable reducing variation and complexity between
+                                                environments. By doing this any environment whether you are in
+                                                development test or production the application runs exactly the same all
+                                                the time</p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <div
+                                            class="feature-img-wrap position-relative d-flex flex-column">
+                                            <ul class="img-overlay-list list-unstyled">
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Compute, Storage</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Networking, Security</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Messaging, Migrations</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Databases, Management Tools &amp; Analytics
+                                                    </h6>
+                                                </li>
+                                            </ul>
+                                            <!-- <img src="assets/img/screen/widget-11.png" alt="feature tab" class="img-fluid mt-4 mt-lg-0 mt-xl-0"> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade pt-60" id="tab-4" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>AWS vs Private Cloud</h3>
+                                            <p>If you're looking for ease of use, then private cloud is the choice for
+                                                you. Liquid Web's VMware Private Cloud can provide you with all of the
+                                                features, storage, and security you need to manage your important
+                                                data.
+                                            </p>
+                                            <p>While AWS offers a wide variety of products, their EC2 is really the only
+                                                application comparable to a private cloud solution. And that solution is
+                                                very much a do-it yourself setup. There are a seemingly endless
+                                                number of customizable components users have to consider when setting up
+                                                AWS</p>
+                                            <p>By using Liquid Web's VMware Private Cloud, customers will get a
+                                                done-for-you solution that doesn't require any additional knowledge.
+                                                Virtualization and setting up instances through AWS requires a
+                                                significant
+                                                amount of additional training and can be a very daunting task for the
+                                                average user</p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <!-- <div class="feature-img-wrap position-relative d-flex flex-column align-items-end">
+                                            <ul class="img-overlay-list list-unstyled">
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Compute, Storage</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Networking, Security</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Messaging, Migrations</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Databases, Management Tools &amp; Analytics
+                                                    </h6>
+                                                </li>
+                                            </ul> -->
+                                        <img src="assets/img/screen/widget-11.png" alt="feature tab"
+                                            class="img-fluid mt-4 mt-lg-0 mt-xl-0">
+                                        <!-- </div> -->
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <!--feature tab section end-->
+
+        <!--faq section start-->
+        <section class="faq-section ptb-60 bg-dark">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center">
+                            <h4 class="h5 text-primary">Benefits of Macincode Tecnologies Dev[Sec]Ops</h4>
+                            <p> One involves moving existing tools to cloud resources as micro-services, which you must
+                                then integrate. The other may involve scraping existing tools and adopting a DaaS. </p>
+                            <h2>Pros and Cons</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-between">
+                    <div class="col-lg-5 col-12">
+                        <div class="faq-wrapper">
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">1.</span> Managed
+                                    services provide access to dedicated DevOps engineers for support, expertise and
+                                    optimization.</p>
+                            </div>
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">2.</span> Provider
+                                    teams have experience across a range of organizations and industries, and can
+                                    customize solutions for you based on that experience. </p>
+
+                            </div>
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">3.</span> DaaS teams
+                                    can provide mentorship and guidance, which helps your team improve their own skills.
+                                    This enables teams to learn from the mistakes of others
+                                    and prevents repeating mistake.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12">
+                        <div class="faq-wrapper">
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">1.</span> The
+                                    importance of pipeline management and availability requires you to partner with a
+                                    service provider that is reliable and can ensure zero to minimal
+                                    interruptions
+                                </p>
+                            </div>
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">2.</span> Outsourcing
+                                    infrastructure demands and providing access to source code and other sensitive data
+                                    and systems. This can create a security risk that you
+                                    are not in control of
+                                </p>
+                            </div>
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">3.</span> DevOps teams
+                                    still need to understand the tools being implemented and the basics of how to manage
+                                    and use those tools</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--faq section end-->
+
+        <!--feature tab section start-->
+        <section class="feature-section-two ptb-120">
+            <div class="container">
+                <div class="row align-items-center justify-content-lg-between justify-content-center">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="feature-content-wrap">
+                            <div class="section-heading">
+                                <h2>We are Dev[Sec]Ops experts on IT Infrastructure</h2>
+                                <p>The business case for DevOps combined with cloud technology for a successful IT
+                                    transformation is trifold</p>
+                            </div>
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex align-items-start mb-4">
+                                    <div class="icon-box bg-primary rounded me-4">
+                                        <i class="fas fa-bezier-curve text-white"></i>
+                                    </div>
+                                    <div class="icon-content">
+                                        <h3 class="h5">Faster Deployment</h3>
+                                        <p>Bring products to market faster through faster access to development
+                                            environments and streamlined developer processes.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start mb-4">
+                                    <div class="icon-box bg-danger rounded me-4">
+                                        <i class="fas fa-fingerprint text-white"></i>
+                                    </div>
+                                    <div class="icon-content">
+                                        <h3 class="h5">Source Code Secure &amp; Automation</h3>
+                                        <p>Automation and architecture as code reduce cloud complexity and even system
+                                            maintenance. Add high security with automated, repeatable processes that
+                                            serve to eliminate inaccurate error and, even more importantly,
+                                            develop security controls from the very beginning.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start mb-4 mb-lg-0">
+                                    <div class="icon-box bg-dark rounded me-4">
+                                        <i class="fas fa-headset text-white"></i>
+                                    </div>
+                                    <div class="icon-content">
+                                        <h3 class="h5">CI/CD Operations</h3>
+                                        <p>Reduce downtime through cloud-based continuous operations. Moreover, in the
+                                            process of applying automation, developers can build stateless cloud
+                                            application development, which increases availability and failover
+                                            sability, in the process increasing business reliability and customer
+                                            satisfaction.
+                                        </p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-7">
+                        <div class="feature-img-wrap">
+                            <img src="assets/img/feature-hero-img.svg" alt="feature image"
+                                class="img-fluid rounded-custom">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--feature section start-->
+        <section class="feature-section">
+            <div class="container-fluid">
+                <div class="feature-container mx-lg-5 position-relative bg-gradient ptb-120 rounded-custom">
+                    <img src="assets/img/feature-bg-1.jpg" alt="feature-bg"
+                        class="feature-bg-mockup position-absolute w-100 h-100 left-0 right-0 top-0 bottom-0 rounded-custom">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-6 col-md-12">
+                                <div class="section-heading text-center">
+                                    <h2>Our Special Features</h2>
+                                    <p>Our DevOps team takes the risk risks for provided service on themselves. In
+                                        addition to that, the engagement in larger projects of different projects for
+                                        companies in various industries, which enables us to constantly
+                                        improve our experience and be, informed on which tools and approaches work best
+                                        for what projects </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row align-items-center">
+                            <div class="col-lg-4 col-md-6">
+                                <div class="position-relative">
+                                    <div
+                                        class="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
+                                        <div class="feature-icon d-inline-block bg-primary-soft rounded-circle mb-32">
+                                            <i class="fad fa-shield-alt text-primary fa-2x"></i>
+                                        </div>
+                                        <h3 class="h5">Security &amp; Privacy</h3>
+                                        <p class="mb-0">Added automated High level security and data privacy is our
+                                            primary goal to achieve.</p>
+                                    </div>
+                                    <!--pattern start-->
+                                    <div class="dot-shape-bg position-absolute z--1 left--40 top--40">
+                                        <img src="assets/img/shape/dot-big-square.svg" alt="shape">
+                                    </div>
+                                    <!--pattern end-->
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="position-relative">
+                                    <div
+                                        class="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0">
+                                        <div class="feature-icon d-inline-block bg-danger-soft rounded-circle mb-32">
+                                            <i class="fad fa-comment-alt-smile text-danger fa-2x"></i>
+                                        </div>
+                                        <h3 class="h5">Increase scalability</h3>
+                                        <p class="mb-0">scalability becomes an integral part of applications as they are
+                                            developed, while reducing the cost of infrastructure and increasing global
+                                            reach.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="position-relative">
+                                    <div
+                                        class="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0">
+                                        <div class="feature-icon d-inline-block bg-success-soft rounded-circle mb-32">
+                                            <i class="fad fa-grin-stars text-success fa-2x"></i>
+                                        </div>
+                                        <h3 class="h5">Architect Automation</h3>
+                                        <p class="mb-0">Automation and architecture as code reduce cloud complexity and
+                                            even system maintenance.</p>
+                                    </div>
+                                    <!--pattern start-->
+                                    <div class="dot-shape-bg position-absolute z--1 right--40 bottom--40">
+                                        <img src="assets/img/shape/dot-big-square.svg" alt="shape">
+                                    </div>
+                                    <!--pattern end-->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature section end-->
+
+
+        <!--career promo start-->
+        <section class="career-promo ptb-120 bg-light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="section-heading text-center">
+                            <h4 class="h5 text-primary">Why Join Us</h4>
+                            <h2>Great Working Environment</h2>
+                            <!-- <p>Revolutionary paradigms before enabled interfaces dynamically transition technically sound paradigms with cutting-edge initiatives. </p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 col-lg-6">
+                        <div class="single-feature d-flex mt-0 p-5 bg-white rounded-custom">
+                            <span class="fas fa-house-user fa-2x text-primary"></span>
+                            <div class="ms-4 mt-2">
+                                <h5>Remote Working Facilities</h5>
+                                <p class="mb-0">Connect all your developers with high level remote environment with
+                                    source level security and monitoring tools </p><br>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <div class="single-feature d-flex mt-4 mt-xl-0 mt-lg-0 mt-md-0 p-5 bg-white rounded-custom">
+                            <span class="fas fa-clock fa-2x text-primary"></span>
+                            <div class="ms-4 mt-2">
+                                <h5>Private Cloud at ease</h5>
+                                <p class="mb-0">Private Cloud hosting operates within Windows and Linux environments on
+                                    easy-to-use frameworks and server stacks. Once your infrastructure gets set up,
+                                    you're ready to go </p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-6">
+                        <div class="single-feature d-flex mt-4 p-5 bg-white rounded-custom">
+                            <span class="fas fa-user-friends fa-2x text-primary"></span>
+                            <div class="ms-4 mt-2">
+                                <h5>Dev[Sec]Ops</h5>
+                                <p class="mb-0">The aim of DevOps analytics is to uncover the hidden value of CI/CD logs
+                                    and events and demonstrate various benefits at different levels at your convenience.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <div class="single-feature d-flex mt-4 p-5 bg-white rounded-custom">
+                            <span class="fas fa-briefcase-medical fa-2x text-primary"></span>
+                            <div class="ms-4 mt-2">
+                                <h5>Cloud Infrastructure</h5>
+                                <p class="mb-0">Use of our own Cloud Infrastructure helps to use adequate tool meant for
+                                    changing, versioning, or building a complete infrastructure by keeping in mind
+                                    efficiency and safety</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--career promo end-->
+
+
+
+    </div>
+    <!--style guide block end-->
+
+
+    <!--footer section start-->
+    <?php include 'footer.php' ?>
+    <!--footer section end-->
+
+    </div>
+
+    <!--build:js-->
+    <script src="assets/js/vendors/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/vendors/swiper-bundle.min.js"></script>
+    <script src="assets/js/vendors/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/vendors/parallax.min.js"></script>
+    <script src="assets/js/vendors/aos.js"></script>
+    <script src="assets/js/app.js"></script>
+    <!--Javascript ends-->
+
+
+    <!-- form script -->
+
+</body>
+
+
+
+</html>

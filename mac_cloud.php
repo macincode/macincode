@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--required meta tags-->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+    <!--twitter og-->
+    <meta name="twitter:site" content="@Macincode">
+    <meta name="twitter:creator" content="@Macincode">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title"
+        content="Macincode Cloud: Your Premier Private Cloud Solution for Unmatched Performance and Security">
+    <meta name="twitter:description" content="Make Macincode Cloud your top choice for private cloud solutions.">
+    <meta name="twitter:image" content="#">
+
+    <!--facebook og-->
+    <meta property="og:url" content="#">
+    <meta name="twitter:title"
+        content="Macincode Cloud: Your Premier Private Cloud Solution for Unmatched Performance and Security">
+    <meta property="og:description" content="Make Macincode Cloud your top choice for private cloud solutions.">
+    <meta property="og:image" content="#">
+    <meta property="og:image:secure_url" content="#">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+
+    <!--meta-->
+    <meta name="description" content="Make Macincode Cloud your top choice for private cloud solutions.">
+    <meta name="author" content="Macincode">
+
+    <!--favicon icon-->
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="16x16">
+
+    <!--title-->
+    <title>Macincode Cloud Services: Empowering Your Digital Infrastructure</title>
+
+    <!--google fonts-->
+    <!--<link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;family=Open+Sans:wght@400;600&amp;display=swap"
+        rel="stylesheet">-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!--<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!--build:css-->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/main2.css">
+    <!-- File Load Ends -->
+
+    <!--custom css start-->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/animation-css.css">
+    <!--custom css end-->
+
+</head>
+
+
+<body>
+
+    <!--preloader start-->
+    <div id="preloader">
+        <div class="preloader-wrap">
+            <img src="assets/img/favicon.png" alt="logo" class="img-fluid preloader-icon" />
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+    <!--preloader end-->
+    <!--main content wrapper start-->
+    <div class="main-wrapper">
+
+        <!--header section start-->
+        <header class="main-header w-100">
+            <?php include 'header.php' ?>
+        </header>
+        <!--header section end-->
+
+
+        <section class="hero-section text-white"
+            style="background: url('assets/img/mac_clou/cyber_banner_img.png')no-repeat center center; padding: 100px 0;">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-10">
+                        <div class="hero-content-wrap mt-5 mt-lg-0 mt-xl-0">
+                            <h1 class="fw-bold display-5 text-white">
+                                Macincode Cloud is the first priority for your private cloud
+                            </h1>
+                            <p class="lead">
+                                A private cloud belongs to a single business or company. It allows businesses to use
+                                their own infrastructure.
+                            </p>
+                            <div class="action-btn mt-5 align-items-center d-block d-sm-flex d-lg-flex d-md-flex">
+                                <a href="request-demo.php" class="btn btn-primary me-3">Discover More</a>
+                                <!-- <a href=""
+                                    class="text-decoration-none popup-youtube d-inline-flex align-items-center watch-now-btn mt-3 mt-lg-0 mt-md-0">
+                                    <i class="fas fa-play"></i> How It Works
+                                </a> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-8 mt-5">
+                        <div class="hero-img position-relative circle-shape-images">
+                            <img src="assets/img/mac_clou/cyber_banner_image.svg" alt="hero img"
+                                class="img-fluid position-relative z-5" />
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="cyber-down-btn text-center position-relative d-none d-lg-block">
+                    <a href="#cyber-about" class="text-primary" style="top: 70px;">
+                        <i class="far fa-arrow-down"></i>
+                    </a>
+                </div> -->
+            </div>
+        </section>
+        <!-- Hero End -->
+
+        <!--feature promo section start-->
+        <section class="feature-promo ptb-60 bg-light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7 col-md-12">
+                        <div class="section-heading text-center">
+                            <h2>With all the Features You Need with own Private Cloud</h2>
+                            <p>A private cloud belongs to a single business or company. It allows businesses to use
+                                their own infrastructure.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-feature-promo p-lg-5 p-4 text-center mt-3">
+                            <div class="feature-icon icon-center pb-5 rounded-custom bg-primary">
+                                <i class="fal fa-layer-group fa-2x text-white"></i>
+                            </div>
+                            <div class="feature-info-wrap">
+                                <h3 class="h5">Private Cloud Infrastructure</h3>
+                                <p class="pjus">This infrastructure might host to the company itself or anywhere
+                                    externally. The server of a private cloud is secure. Organizations can predicate
+                                    bottlenecks and server downtime. All IT services such as data storage, security,
+                                    and backup are belong to only one dedicated organization.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-feature-promo p-lg-5 p-4 text-center mt-3">
+                            <div class="feature-icon icon-center pb-5 rounded-custom bg-danger">
+                                <i class="fal fa-shield-check fa-2x text-white"></i>
+                            </div>
+                            <div class="feature-info-wrap">
+                                <h3 class="h5">Highly Secure</h3>
+                                <p class="pjusp">One of the major advantages offered by the private cloud is a higher
+                                    level of security. And the security of data is what matters for the user. According
+                                    to one research, 90 percent of IT professionals are concerned about
+                                    data and application security in public clouds</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="single-feature-promo p-lg-5 p-4 text-center mt-3">
+                            <div class="feature-icon icon-center pb-5 rounded-custom bg-dark">
+                                <i class="fal fa-code fa-2x text-white"></i>
+                            </div>
+                            <div class="feature-info-wrap">
+                                <h3 class="h5">Fast Performance &amp; Development</h3>
+                                <p class="pjus">Due to virtualization resources are not physically limited in a private
+                                    cloud. And, we can manage on higher demand with better scalability and performance.
+                                    It provides elasticity for managing the isolation of single-tenant
+                                    servers
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row pt-lg-5 pt-3">
+                    <div class="col-lg-6 mt-4">
+                        <div
+                            class="position-relative d-flex flex-column flex-wrap bg-danger-soft p-5 rounded-custom">
+                            <div class="cta-left-info mb-2">
+                                <h5>Utilize your software data</h5>
+                                <p>Introduce refined DevOps model with appropriate technology stack and automation
+                                    tools. </p><br>
+                            </div>
+                            <div class="mt-auto">
+                                <a href="request-demo.php" class="btn btn-outline-primary btn-sm">Start For Free</a>
+                            </div>
+                            <div class="cta-img position-absolute right-0 bottom-0">
+                                <img src="assets/img/cta-img-1.png" alt="cta img" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mt-4">
+                        <div
+                            class="position-relative d-flex flex-column flex-wrap bg-primary-soft p-5 rounded-custom">
+                            <div class="cta-left-info mb-2">
+                                <h5>Get real time updated anytime</h5>
+                                <p>Understand your operational goals and assess existing work processes and team
+                                    dynamics to gauge DevOps capabilities. </p>
+                            </div>
+                            <div class="mt-auto">
+                                <a href="request-demo.php" class="btn btn-outline-primary btn-sm">Start For Free</a>
+                            </div>
+                            <div class="cta-img position-absolute right-0 bottom-0">
+                                <img src="assets/img/cta-img-2.png" alt="cta img" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature promo section end-->
+
+
+        <!--our work process start-->
+        <section class="work-process bg-dark text-white pt-60">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center" data-aos="fade-up">
+                            <h2>Services that we offer</h2>
+                            <p>Together, DevOps and cloud computing are a powerhouse. While each offers greater
+                                effectiveness and business impact, together they are able to drive meaningful IT
+                                transformation that directly impacts business goals, regardless
+                                of the DevOps definition</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row d-flex align-items-center">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="50">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-folder-tree fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Cloud Consulting Services</h3>
+                            <p class="mb-0">We analyze your current system and requirements or your system needs to help
+                                you find the most cost-effective and efficient cloud-based solutions</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="100">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-bezier-curve fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Infrastructure As Code</h3>
+                            <p class="mb-0">Treats dynamic infrastructure as a software system, which means development
+                                tools and agile practices like TDD, CI, and CD can be used</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="150">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-layer-group fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Cost optimization</h3>
+                            <p class="mb-0">Cost Optimization is a professional advisory service that can identify and
+                                reduce your cloud gaps by right-costing and right-sizing on server usage for your
+                                software needs</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card-two text-center px-4 py-lg-5 py-4 rounded-custom mt-3"
+                            data-aos="fade-up" data-aos-delay="200">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <i class="fad fa-truck fa-2x"></i>
+                            </div>
+                            <h3 class="h5">DevOps Setup</h3>
+                            <p class="mb-0">We addresses SDLC challenges through improved collaboration, workflow, and
+                                automation solutions while improving the quality and reducing costs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--our work process end-->
+
+
+        <!--work process section start-->
+        <section class="work-process ptb-60">
+            <div class="container">
+                <!-- <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center" data-aos="fade-up">
+                            <h4 class="h5 text-primary">Process</h4>
+                            <h2>We Follow Our Work Process</h2>
+                            <p>Conveniently mesh cooperative services via magnetic outsourcing. Dynamically grow functionalized value whereas accurate e-commerce. </p>
+                        </div>
+                    </div>
+                </div> -->
+                <div class="row d-flex align-items-center">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-3 mb-lg-0"
+                            data-aos="fade-up" data-aos-delay="50">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">1</span>
+                            </div>
+                            <h3 class="h5">DevSecOps Plan</h3>
+                            <p class="mb-0">Incorporates security as a significant component of DevOps practices.
+                                Through continuous monitoring, assessment and analysis.</p>
+                        </div>
+                    </div>
+                    <div class="dots-line first"></div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-3 mb-lg-0"
+                            data-aos="fade-up" data-aos-delay="100">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">2</span>
+                            </div>
+                            <h3 class="h5">AI & Machine Learning Ops</h3>
+                            <p class="mb-0">AI & ML Ops team improve collaboration between data science and development
+                                leading to an automated smart decision making on.</p>
+                        </div>
+                    </div>
+                    <div class="dots-line first"></div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-3 mb-lg-0 mb-md-0"
+                            data-aos="fade-up" data-aos-delay="150">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">3</span>
+                            </div>
+                            <h3 class="h5">Cloud Architecture audit</h3>
+                            <p class="mb-0">Service performs an in-depth analysis of the Application architecture,
+                                Network design, Initial system sizing and storage design, Security design, Scaling,
+                                Monitoring & Alerting process</p>
+                        </div>
+                    </div>
+                    <div class="dots-line first"></div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-0"
+                            data-aos="fade-up" data-aos-delay="200">
+                            <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                                <span class="h2 mb-0 text-primary fw-bold">4</span>
+                            </div>
+                            <h3 class="h5">Disaster Management</h3>
+                            <p class="mb-0">Disaster Recovery services enable business continuity without any hindrance
+                                to the operations in the event of a disaster.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--work process section end-->
+
+
+
+
+        <!--feature tab section start-->
+        <section class="feature-tab-section ptb-60 bg-light">
+            <div class="container">
+                <div class="row justify-content-center align-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center">
+                            <h4 class="h5 text-primary">Features</h4>
+                            <h2>Powerful Advanced Features</h2>
+                            <p>Dynamically initiate market positioning total linkage with clicks-and-mortar technology
+                                progressively procrastinate compelling.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <ul class="nav justify-content-center feature-tab-list-2 mb-0" id="nav-tab" role="tablist">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#tab-1" data-bs-toggle="tab" data-bs-target="#tab-1"
+                                    role="tab" aria-selected="false">
+                                    Integration of Tools
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#tab-2" data-bs-toggle="tab" data-bs-target="#tab-2"
+                                    role="tab" aria-selected="false">
+                                    Automation Monitoring
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#tab-3" data-bs-toggle="tab" data-bs-target="#tab-3"
+                                    role="tab" aria-selected="false">
+                                    Cloud Resources
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#tab-4" data-bs-toggle="tab" data-bs-target="#tab-4"
+                                    role="tab" aria-selected="false">
+                                    AWS vs Private Cloud
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="nav-tabContent">
+                            <div class="tab-pane fade pt-60 active show" id="tab-1" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>The integration tools are listed below that any companies with Devops or
+                                                Cloud provider can use…</h3>
+                                            <p>Continually network effective bandwidth whereas goal-oriented schemas.
+                                                Intrinsicly incentivize corporate synergy with accurate task
+                                                bricks-and-clicks leadership skills . </p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <!-- <img src="assets/img/screen/widget-12.png" alt="feature tab" class="img-fluid mt-4 mt-lg-0 mt-xl-0"> -->
+                                        <div
+                                            class="feature-img-wrap position-relative d-flex flex-column align-items-end">
+                                            <ul class="img-overlay-list list-unstyled">
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="50">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Software compilation - Git</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="100">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Building - CI tools (like Jenkins)</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Testing - CT (like QuerySurge, Selenium, Cucumber,<br>
+                                                        JMeter)</h6>
+                                                </li>   
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Packaging - artifact repository, application<br>
+                                                        pre-deployment staging</h6>
+                                                </li>
+                                            </ul>
+                                            <!-- <img src="assets/img/screen/widget-12.png" alt="feature image" class="img-fluid mt-4 mt-lg-0 mt-xl-0" data-aos="fade-up"> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade pt-60" id="tab-2" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <!-- <img src="assets/img/screen/widget-8.png" alt="feature tab" class="img-fluid mb-4 mb-lg-0 mb-xl-0"> -->
+                                        <ul class="img-overlay-list list-unstyled">
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Releasing - change, release approvals, release<br>
+                                                    automation
+                                                </h6>
+                                            </li>
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Configuring - infrastructure config, infrastructure as<br>
+                                                    code tools</h6>
+                                            </li>
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Monitoring - applications performance monitoring,<br>
+                                                    end-user experience(Prometheus , Grafana)</h6>
+                                            </li>
+                                            <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                data-aos="fade-up" data-aos-delay="150">
+                                                <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                <h6 class="mb-0">Deployment - Vagrant
+                                                </h6>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>Automation Power</h3>
+                                            <p> Lesser problem moving code from one environment to other if by adopting
+                                                all this automation and tooling you are still making one team a
+                                                bottleneck to move from one step of checking in your code into source
+                                                code
+                                                repository to triggering a build on that and that really doesn't help
+                                                you with the automation</p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade pt-60" id="tab-3" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>Cloud Resources</h3>
+                                            <p>Containerization is another technology that can work as it abstracts a
+                                                number of environment variable reducing variation and complexity between
+                                                environments. By doing this any environment whether you are in
+                                                development test or production the application runs exactly the same all
+                                                the time</p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <div
+                                            class="feature-img-wrap position-relative d-flex flex-column align-items-end">
+                                            <ul class="img-overlay-list list-unstyled">
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Compute, Storage</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Networking, Security</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Messaging, Migrations</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3"
+                                                    data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Databases, Management Tools &amp; Analytics
+                                                    </h6>
+                                                </li>
+                                            </ul>
+                                            <!-- <img src="assets/img/screen/widget-11.png" alt="feature tab" class="img-fluid mt-4 mt-lg-0 mt-xl-0"> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade pt-60" id="tab-4" role="tabpanel">
+                                <div class="row justify-content-center align-items-center justify-content-around">
+                                    <div class="col-lg-5">
+                                        <div class="feature-tab-info">
+                                            <h3>AWS vs Private Cloud</h3>
+                                            <p>If you're looking for ease of use, then private cloud is the choice for
+                                                you. Liquid Web's VMware Private Cloud can provide you with all of the
+                                                features, storage, and security you need to manage your important
+                                                data.
+                                            </p>
+                                            <p>While AWS offers a wide variety of products, their EC2 is really the only
+                                                application comparable to a private cloud solution. And that solution is
+                                                very much a do-it yourself setup. There are a seemingly endless
+                                                number of customizable components users have to consider when setting up
+                                                AWS</p>
+                                            <p>By using Liquid Web's VMware Private Cloud, customers will get a
+                                                done-for-you solution that doesn't require any additional knowledge.
+                                                Virtualization and setting up instances through AWS requires a
+                                                significant
+                                                amount of additional training and can be a very daunting task for the
+                                                average user</p>
+                                            <!-- <a href="#" class="text-primary text-decoration-none mt-4 d-block">Know More
+                                                About Us
+                                                <i class="far fa-arrow-right ms-2"></i></a> -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <!-- <div class="feature-img-wrap position-relative d-flex flex-column align-items-end">
+                                            <ul class="img-overlay-list list-unstyled">
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Compute, Storage</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Networking, Security</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Messaging, Migrations</h6>
+                                                </li>
+                                                <li class="d-flex align-items-center bg-white rounded shadow-sm p-3" data-aos="fade-up" data-aos-delay="150">
+                                                    <i class="fas fa-check bg-primary text-white rounded-circle"></i>
+                                                    <h6 class="mb-0">Databases, Management Tools &amp; Analytics
+                                                    </h6>
+                                                </li>
+                                            </ul> -->
+                                        <img src="assets/img/screen/widget-11.png" alt="feature tab"
+                                            class="img-fluid mt-4 mt-lg-0 mt-xl-0">
+                                        <!-- </div> -->
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <!--feature tab section end-->
+
+        <!--faq section start-->
+        <section class="faq-section ptb-60 bg-dark">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-6">
+                        <div class="section-heading text-center">
+                            <h4 class="h5 text-primary">Benefits of Macincode Private Cloud</h4>
+                            <p> One involves moving existing tools to cloud resources as micro-services, which you must
+                                then integrate. The other may involve scraping existing tools and adopting a DaaS. </p>
+                            <h2>Pros and Cons</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center justify-content-between">
+                    <div class="col-lg-5 col-12">
+                        <div class="faq-wrapper">
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">1.</span> Better
+                                    security: arguably the most important benefit of a private cloud is security. In a
+                                    private cloud, the user has greater control over the security
+                                    software in use and has control over access to their data. Fully enforced compliance
+                                    with regulatory standards.
+                                </p>
+                            </div>
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">2.</span> Guaranteed
+                                    compatibility: public cloud environments can limit the number and/or type of
+                                    programs, data, and options that users deploy in their public
+                                    cloud. You can do what you need with your private cloud to ensure it meets your
+                                    computing and data storage needs.
+                                </p>
+                            </div>
+                            <div class="faq-item">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">3.</span> More
+                                    flexibility: one of the primary benefits of all types of cloud environments,
+                                    flexibility is often the first reason companies cite when migrating
+                                    to the cloud. Flexibility is a benefit of public, private, and hybrid clouds, In
+                                    essence, a private cloud can be molded to be whatever you want or need it to be.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12">
+                        <div class="faq-wrapper">
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">1.</span> Cost: A
+                                    private cloud can come with higher costs, it all comes down to how you deploy that
+                                    private cloud environment. A complete, onsite managed private
+                                    cloud could come with costs to invest in servers, data centers, network
+                                    infrastructure, and software licenses. However, hosted private clouds can negate
+                                    costs by reducing the need for onsite IT staff to deploy and manage
+                                    your private cloud
+                                </p>
+                            </div>
+                            <div class="faq-item mb-5">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">2.</span> Maintenance:
+                                    in both hosted and managed private cloud environments, you can find yourself paying
+                                    greater maintenance costs for your cloud infrastructure
+                                    and other services. For example, a hosted private cloud requires capital investments
+                                    in servers, networking equipment, and data centers. Again, this can be avoided with
+                                    a virtual or managed private cloud environment
+                                    that lowers the cost of maintaining and deploying the cloud</p>
+                            </div>
+                            <div class="faq-item">
+                                <p><span class="h3 text-primary me-2" style="font-size: 1.3rem;">3.</span> Too many
+                                    options: finally, certain companies may feel overwhelmed by the number of options
+                                    available when building a private cloud. Not every company
+                                    needs unlimited storage for high volumes of data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <!--faq section end-->
+
+        <!--feature tab section start-->
+        <section class="why-choose-us pt-60 pb-120">
+            <div class="container">
+                <div class="row justify-content-lg-between justify-content-center align-items-center">
+                    <div class="col-lg-5 col-md-7 order-1 order-lg-0">
+                        <div class="why-choose-img position-relative">
+                            <img src="assets/img/feature-hero-img-2.svg" class="img-fluid" alt="duel-phone">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12 order-0 order-lg-1">
+                        <div class="why-choose-content">
+                            <div class="mb-32">
+                                <h2>Benefits of Private Cloud Infrastructure</h2>
+                                <p>The public cloud is the most widely used cloud as it is less costly. But it divides
+                                    resources among multiple users and compromises security. Where on the other side,
+                                    the private cloud provides a high amount of privacy and
+                                    security. As it belongs to a single organization. </p>
+                            </div>
+                            <ul class="list-unstyled d-flex flex-wrap list-two-col">
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Pay-as-you-go
+                                    model</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Dedicated clouds
+                                    on-site</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Resource
+                                    Utilization</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Better Stability
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Higher level of
+                                    security</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Customization &
+                                    Flexibility</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Managed Compliance
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Business
+                                    Continuity</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Performance &amp;
+                                    Scalability</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Geographic
+                                    availability</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="feature-section-two ptb-120">
+            <div class="container">
+                <div class="row align-items-center justify-content-lg-between justify-content-center">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="feature-content-wrap">
+                            <div class="section-heading">
+                                <h2>We are Dev[Sec]Ops experts on IT Infrastructure</h2>
+                                <p>The business case for DevOps combined with cloud technology for a successful IT
+                                    transformation is trifold</p>
+                            </div>
+                            <ul class="list-unstyled mb-0">
+                                <li class="d-flex align-items-start mb-4">
+                                    <div class="icon-box bg-primary rounded me-4">
+                                        <i class="fas fa-bezier-curve text-white"></i>
+                                    </div>
+                                    <div class="icon-content">
+                                        <h3 class="h5">Faster Deployment</h3>
+                                        <p>Bring products to market faster through faster access to development
+                                            environments and streamlined developer processes.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start mb-4">
+                                    <div class="icon-box bg-danger rounded me-4">
+                                        <i class="fas fa-fingerprint text-white"></i>
+                                    </div>
+                                    <div class="icon-content">
+                                        <h3 class="h5">Source Code Secure &amp; Automation</h3>
+                                        <p>Automation and architecture as code reduce cloud complexity and even system
+                                            maintenance. Add high security with automated, repeatable processes that
+                                            serve to eliminate inaccurate error and, even more importantly,
+                                            develop security controls from the very beginning.
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start mb-4 mb-lg-0">
+                                    <div class="icon-box bg-dark rounded me-4">
+                                        <i class="fas fa-headset text-white"></i>
+                                    </div>
+                                    <div class="icon-content">
+                                        <h3 class="h5">CI/CD Operations</h3>
+                                        <p>Reduce downtime through cloud-based continuous operations. Moreover, in the
+                                            process of applying automation, developers can build stateless cloud
+                                            application development, which increases availability and failover
+                                            sability, in the process increasing business reliability and customer
+                                            satisfaction.
+                                        </p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-7">
+                        <div class="feature-img-wrap">
+                            <img src="assets/img/feature-hero-img.svg" alt="feature image"
+                                class="img-fluid rounded-custom">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature tab section end-->
+
+
+        <!--feature promo section start-->
+        <section class="feature-section ptb-60">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 col-md-12">
+                        <div class="section-heading text-center">
+                            <h4 class="text-primary h5">Build Quality</h4>
+                            <h2>Our Special Features</h2>
+                            <p>Our DevOps team takes the risk risks for provided service on themselves. In addition to
+                                that, the engagement in larger projects of different projects for companies in various
+                                industries, which enables us to constantly improve
+                                our experience and be, informed on which tools and approaches work best for what
+                                projects </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="position-relative">
+                            <div
+                                class="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0 z-2">
+                                <div class="feature-icon d-inline-block bg-primary-soft rounded-circle mb-32">
+                                    <i class="fad fa-shield-alt text-primary fa-2x"></i>
+                                </div>
+                                <h3 class="h5">Security &amp; Privacy</h3>
+                                <p class="mb-0">Added automated High level security and data privacy is our primary goal
+                                    to achieve.</p>
+                            </div>
+                            <!--pattern start-->
+                            <div class="dot-shape-bg position-absolute z--1 left--40 top--40">
+                                <img src="assets/img/shape/dot-big-square.svg" alt="shape">
+                            </div>
+                            <!--pattern end-->
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="position-relative">
+                            <div
+                                class="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0 mt-md-0">
+                                <div class="feature-icon d-inline-block bg-danger-soft rounded-circle mb-32">
+                                    <i class="fad fa-comment-alt-smile text-danger fa-2x"></i>
+                                </div>
+                                <h3 class="h5">Increase scalability</h3>
+                                <p class="mb-0">scalability becomes an integral part of applications as they are
+                                    developed, while reducing the cost of infrastructure and increasing global reach.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="position-relative">
+                            <div class="cta-card rounded-custom text-center custom-shadow p-5 bg-white mt-4 mt-lg-0">
+                                <div class="feature-icon d-inline-block bg-success-soft rounded-circle mb-32">
+                                    <i class="fad fa-grin-stars text-success fa-2x"></i>
+                                </div>
+                                <h3 class="h5">Architect Automation</h3>
+                                <p class="mb-0">Automation and architecture as code reduce cloud complexity and even
+                                    system maintenance.</p>
+                            </div>
+                            <!--pattern start-->
+                            <div class="dot-shape-bg position-absolute z--1 right--40 bottom--40">
+                                <img src="assets/img/shape/dot-big-square.svg" alt="shape">
+                            </div>
+                            <!--pattern end-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature promo section end-->
+
+
+        <section class="why-choose-us pb-120">
+            <div class="container">
+                <div class="row justify-content-lg-between align-items-center">
+                    <div class="col-lg-6 col-12 order-1 order-lg-0">
+                        <div class="feature-img-holder mt-5 mt-lg-0 mt-xl-0">
+                            <img src="assets/img/screen/widget-7.png" class="img-fluid" alt="feature-image">
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-12">
+                        <div class="why-choose-content">
+                            <div class="icon-box rounded-custom bg-primary shadow-sm d-inline-block">
+                                <i class="fal fa-shield-check fa-2x text-white"></i>
+                            </div>
+                            <h2>Need Any Add-Ons Services?</h2>
+                            <p>Distinctively promote add-ons tools for best integration of CI/CD Pipeline and Security
+                                Compliance for better optimization</p>
+                            <ul class="list-unstyled d-flex flex-wrap list-two-col mt-4 mb-4">
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Web Application
+                                    Firewall</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Security Reporting
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Log Management
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Managed Patching
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Conf Management
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Services
+                                    Observability</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Vulnerability
+                                    Scanning</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Security
+                                    Compliance</li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Architecture Audit
+                                </li>
+                                <li class="py-1"><i class="fas fa-check-circle me-2 text-primary"></i>Premium Storage
+                                    Access</li>
+                            </ul>
+                            <!-- <a href="#" class="text-primary text-decoration-none">Know More About Us <i
+                                    class="far fa-arrow-right ms-2"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature left right content end-->
+
+        <!--feature section start-->
+        <section class="feature-section">
+            <div class="container-fluid">
+                <div class="feature-container mx-lg-5 position-relative bg-gradient ptb-120 rounded-custom">
+                    <img src="assets/img/feature-bg-1.jpg" alt="feature-bg"
+                        class="feature-bg-mockup position-absolute w-100 h-100 left-0 right-0 top-0 bottom-0 rounded-custom">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 col-lg-6">
+                                <div class="feature-bg-img-content position-relative z-5">
+                                    <div class="section-heading">
+                                        <h2>Private Cloud with DaaS Use Cases</h2>
+                                        <p>SaaS Applications, Predictable Spend, Feature-Rich & Ease of Consumption.</p>
+                                        <p>With the high performance NetApp SAN (Storage Area Network), your files can
+                                            be stored centrally and accessed across your virtual machines.</p>
+                                    </div>
+
+                                    <ul class="list-unstyled d-flex flex-wrap list-two-col mt-5 mb-0 h_dm">
+                                        <li class="py-3">
+                                            <h3 class="feature-number text-primary mb-2">55%</h3>
+                                            <p>E-Governance Applications are developed under Private Cloud
+                                                Infrastructure</p>
+                                        </li>
+                                        <li class="py-3">
+                                            <h3 class="feature-number text-primary mb-2">5K+</h3>
+                                            <p>Targeted cloud resources suggested to utilize the storage, databases,
+                                                Networking, Security &amp; more.</p>
+                                        </li>
+                                        <!-- <li class="py-3">
+                                            <h3 class="feature-number text-primary mb-2">15M+</h3>
+                                            <p>Completely strategize long-term high-impact paradigms. </p>
+                                        </li>
+                                        <li class="py-3">
+                                            <h3 class="feature-number text-primary mb-2">95%</h3>
+                                            <p>Uniquely negotiate compelling platforms via standardized. </p>
+                                        </li> -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--feature section end-->
+
+
+        <!--our work process start-->
+        <section class="work-process ptb-120">
+            <div class="container">
+                <div class="row align-items-center justify-content-between">
+                    <div class="col-lg-5 col-md-12 order-1 order-lg-0">
+                        <div class="img-wrap">
+                            <img src="assets/img/mac_clou/cloud-env.PNG" alt="work process"
+                                class="img-fluid rounded-custom">
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-md-12 order-1 order-lg-0">
+                        <div class="img-wrap">
+                            <img src="assets/img/mac_clou/cloud-tools.PNG" alt="work process"
+                                class="img-fluid rounded-custom">
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center justify-content-between">
+                    <div class="col-lg-5 col-md-12 order-1 order-lg-0">
+                        <ul class="work-process-list list-unstyled">
+                            <li class="d-flex align-items-start mb-4">
+                                <div class="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
+                                    <i class="far fa-folder-tree fa-2x"></i>
+                                </div>
+                                <div class="icon-content">
+                                    <span class="text-primary h6">Compute</span>
+                                    <h3 class="h5 mb-2">EC2, Lambda, Elastic Beanstalk</h3>
+                                    <p>EC2 provides its users a true virtual computing platform. <br>Lambda is a service
+                                        that lets you run your code when a particular event occurs, which is defined by
+                                        you or when some conditions are met. <br>Elastic beanstalk
+                                        is a Platform As A service (PAAS) as it allows users to directly us a
+                                        pre-configured server for their application.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start mb-4 mb-lg-0">
+                                <div class="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
+                                    <i class="far fa-truck fa-2x"></i>
+                                </div>
+                                <div class="icon-content">
+                                    <span class="text-primary h6">NETWORKING</span>
+                                    <h3 class="h5 mb-2">API Gateway, VPC IP Address Manager (IPAM) </h3>
+                                    <p> API Gateway - Developers use micro services to build and deploy apps in a
+                                        fast-paced, iterative way. APIs are one of the most common ways that micro
+                                        services communicate. <br>VPC IP Address Manager - VPC IP Address
+                                        Manager (IPAM) is a VPC feature that makes it easier for you to plan, track, and
+                                        monitor IP addresses for your AWS workloads.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start mb-4">
+                                <div class="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
+                                    <i class="far fa-layer-group fa-2x"></i>
+                                </div>
+                                <div class="icon-content">
+                                    <span class="text-primary h6">SECURITY, IDENTITY</span>
+                                    <h3 class="h5 mb-2">Procedures to follow the utmost Data Security and Privacy</h3>
+                                    <p>Identity and Access Management (IAM), Network Firewall for VPC, Certificate
+                                        Manager (ACM) handles the complexity of creating, storing, and renewing public
+                                        and private SSL/TLS X.509 certificates. <br>WAF & Shield - a
+                                        web application firewall that lets you monitor the HTTP and HTTPS requests.
+                                        <br>GuardDuty - GuardDuty is a continuous security monitoring service that
+                                        analyzes and processes data sources, such as CloudTrail data
+                                        events for S3 logs, CloudTrail management event logs, DNS logs, Amazon EBS
+                                        volume data, EKS audit logs, and VPC flow logs
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6 col-md-12 order-0 order-lg-1">
+                        <ul class="work-process-list list-unstyled">
+                            <li class="d-flex align-items-start mb-4">
+                                <div class="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
+                                    <i class="far fa-bezier-curve fa-2x"></i>
+                                </div>
+                                <div class="icon-content">
+                                    <span class="text-primary h6">STORAGE</span>
+                                    <h3 class="h5 mb-2">Simple Storage Service (S3), Elastic File System (EFS), S3
+                                        Storage Gateway &amp; Elastic Block Storage </h3>
+                                    <p>S3 (Simple Storage Service) provides object storage, which is built for storing
+                                        and recovering data. <br> EFS is a managed file storage, which can be mounted on
+                                        only Linux-based operating systems. <br> EBS (Amazon Elastic
+                                        Block Store) is a block type storage.<br>A S3 File Gateway simplifies file
+                                        storage in S3, integrates to existing applications through industry-standard
+                                        file system protocols, and provides a cost-effective alternative
+                                        to on-premises storage
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li class="d-flex align-items-start mb-4 mb-lg-0">
+                                <div class="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
+                                    <i class="far fa-layer-group fa-2x"></i>
+                                </div>
+                                <div class="icon-content">
+                                    <span class="text-primary h6">DATABASE</span>
+                                    <h3 class="h5 mb-2">Relational Database Services (RDS), DyamoDB, Neptune &amp;
+                                        ElastiCache</h3>
+                                    <p>DynamoDB is a fast NoSQL Database DynamoDB offers much more than that, including
+                                        Streams, Global and Local Secondary Indexes, Multi-region and Multi-master
+                                        replication with enterprise-grade security and in-memory caching
+                                        for big scale</p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start mb-4 mb-lg-0">
+                                <div class="process-icon-2 border border-2 rounded-custom bg-white me-4 mt-2">
+                                    <i class="far fa-layer-group fa-2x"></i>
+                                </div>
+                                <div class="icon-content">
+                                    <span class="text-primary h6">CONTAINERS</span>
+                                    <h3 class="h5 mb-2">Elastic Kubernetes Services (EKS), Elastic Container Services
+                                        (ECS) &amp; Red Hat OpenShift Services</h3>
+                                    <p> It is a managed service that allows you to run Kubernetes on AWS Cloud without
+                                        having to set up, administer, or maintain your own control plane and nodes. To
+                                        achieve high availability, EKS runs and scales the Kubernetes
+                                        control plane across different Availability Zones</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--our work process end-->
+
+
+
+    </div>
+    <!--style guide block end-->
+
+
+    <!--footer section start-->
+    <?php include 'footer.php' ?>
+    <!--footer section end-->
+
+    </div>
+
+    <!--build:js-->
+    <script src="assets/js/vendors/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/vendors/swiper-bundle.min.js"></script>
+    <script src="assets/js/vendors/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/vendors/parallax.min.js"></script>
+    <script src="assets/js/vendors/aos.js"></script>
+    <script src="assets/js/app.js"></script>
+    <!--Javascript ends-->
+
+
+    <!-- form script -->
+
+</body>
+
+
+
+</html>

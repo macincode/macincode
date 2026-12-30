@@ -1,0 +1,7 @@
+documentation/
+*.zip
+/tools
+*.phar
+error_log
+*.cache
+.DS_Store

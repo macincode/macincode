@@ -1,0 +1,55 @@
+=====================================================================
+HOW TO USE THIS FILE  (do NOT upload this file to the website)
+=====================================================================
+1. Open your server's existing .htaccess (cPanel > File Manager > public_html >
+   .htaccess > Edit; enable "Show Hidden Files" if you cannot see it).
+2. Make a backup copy first (rename the copy to .htaccess.backup).
+3. DELETE the old block that starts with <IfModule mod_rewrite.c> ... </IfModule>
+   (the one with "RewriteRule . index.php [L]"). That rule is what sends mistyped
+   URLs to the home page.
+4. KEEP any lines the server added itself, usually at the bottom, between
+   "# php -- BEGIN cPanel-generated handler" and "# php -- END cPanel-generated handler".
+   Your live file may contain extra lines there (like an AddHandler line). Do not remove them.
+5. Paste everything between the two ===== PASTE START / PASTE END ===== markers below
+   at the TOP of the file, above the cPanel block.
+6. Save, then test:
+      https://macincode.com/contact        -> should open the contact page
+      https://macincode.com/abc-test       -> should show the "Page not found" page
+   If the whole site shows "500 Internal Server Error", restore the backup copy
+   and tell me.
+
+Also upload these files if you have not already: 404.php, robots.txt, talk-to-us.php,
+contact.php (small redirect), and all the other updated .php files.
+
+
+===== PASTE START =====
+# Macincode site rules
+Options -Indexes
+
+# Clean contact URL. The host's firewall challenges any .php URL containing the word
+# "contact" with a bot check, so the page lives in talk-to-us.php and is served at /contact.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^contact\.php$ /contact [R=301,L,NC]
+RewriteRule ^contact/?$ talk-to-us.php [L,NC]
+</IfModule>
+
+# Unknown URLs return a real 404 (not the home page)
+ErrorDocument 404 /404.php
+ErrorDocument 403 /404.php
+
+# Internal files: used by other PHP files, never opened directly by visitors
+<FilesMatch "^(config|seo|analytics|proof|header|footer)\.php$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Never serve private folders or archives
+RedirectMatch 404 ^/(ser-brochures|cert-ai|certificate|logo)(/|$)
+RedirectMatch 404 \.(zip|bak|sql|log)$
+===== PASTE END =====
